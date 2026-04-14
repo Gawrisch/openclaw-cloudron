@@ -1,0 +1,34 @@
+{
+  "id": "ai.openclaw.cloudronapp",
+  "title": "OpenClaw",
+  "author": "Jendrik Gawrisch (based on Andreas Dueren's package)",
+  "description": "Multi-channel AI gateway with extensible messaging integrations",
+  "tagline": "Self-hosted AI gateway with Chrome, tools, and skills",
+  "version": "1.0.8",
+  "healthCheckPath": "/healthz",
+  "httpPort": 8000,
+  "addons": {
+    "localstorage": {},
+    "proxyAuth": {
+      "supportsBearerAuth": true
+    }
+  },
+  "manifestVersion": 2,
+  "website": "https://openclaw.ai",
+  "documentationUrl": "https://docs.openclaw.ai",
+  "contactEmail": "info@shop1000.de",
+  "icon": "file://logo.png",
+  "iconUrl": "https://raw.githubusercontent.com/openclaw/openclaw/main/ui/public/apple-touch-icon.png",
+  "tags": [
+    "ai",
+    "gateway",
+    "chatbot",
+    "automation",
+    "assistant"
+  ],
+  "postInstallMessage": "OpenClaw is running! Login with your Cloudron credentials.\n\nSetup:\n1. SSH into the app: cloudron exec --app <location>\n2. Edit /app/data/.env with your API keys (template already there)\n3. Restart the app\n\nThe gateway token (for API/WebSocket access) is at /app/data/secrets/OPENCLAW_GATEWAY_TOKEN\n\nDocs: https://docs.openclaw.ai",
+  "minBoxVersion": "9.1.0",
+  "memoryLimit": 4294967296,
+  "dockerImage": "ghcr.io/gawrisch/openclaw-cloudron:2026.4.12",
+  "changelog": "file://CHANGELOG"
+}
