@@ -70,7 +70,7 @@ jobs:
           build-args: |
             OPENCLAW_VERSION=${{ steps.version.outputs.version }}
           tags: |
-            ${{ env.REGISTRY }}/${{ github.repository_owner }}/openclaw-cloudron:${{ steps.version_number.outputs.version_num }}
-            ${{ env.REGISTRY }}/${{ github.repository_owner }}/openclaw-cloudron:latest
+            ${{ env.REGISTRY }}/gawrisch/openclaw-cloudron:${{ steps.version_number.outputs.version_num }}
+            ${{ env.REGISTRY }}/gawrisch/openclaw-cloudron:latest
           cache-from: type=gha
           cache-to: type=gha,mode=max
